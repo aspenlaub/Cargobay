@@ -26,6 +26,6 @@
     <None Include="CargoJobs2.xml" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Vishizhukel" Version="2.0.2687.1312" />
+    <PackageReference Include="Vishizhukel" Version="2.0.2690.345" />
   </ItemGroup>
 </Project>
